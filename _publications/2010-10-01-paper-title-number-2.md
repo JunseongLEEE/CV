@@ -6,7 +6,7 @@ permalink: /publication/2010-10-01-paper-title-number-2
 excerpt: 'Work with CALTRANS, Qualcomm institute, predicting California highway traffic'
 date: 2025-06-30
 venue: 'ArXiv'
-paperurl: 'http://academicpages.github.io/files/paper2.pdf'
+paperurl: 'https://junseongleee.github.io/CV/files/paper2.pdf'
 
 ---
 

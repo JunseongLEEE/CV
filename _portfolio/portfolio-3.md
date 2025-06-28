@@ -21,8 +21,8 @@ collection: portfolio
 - Main causes: insufficient rewards for finding items and lack of time for finders
 
 ## App Interface
-![FINDER App Interface](/images/Finder/Finder_image1.png)
-![FINDER App Interface](/images/Finder/Finder_iimage2.png)
+![FINDER App Interface]({{ site.url }}{{ site.baseurl }}/images/Finder/Finder_image1.png)
+![FINDER App Interface]({{ site.url }}{{ site.baseurl }}/images/Finder/Finder_iimage2.png)
 
 The app provides two main user flows:
 - **분실자 화면** (Loser Interface): For users who lost items
@@ -61,7 +61,7 @@ The app provides two main user flows:
 ## Technical Implementation
 
 ### Architecture Overview
-![FINDER Implementation Flow](/images/Finder/Finder_architecture.png)
+![FINDER Implementation Flow]({{ site.url }}{{ site.baseurl }}/images/Finder/Finder_architecture.png)
 
 ### API Integration
 

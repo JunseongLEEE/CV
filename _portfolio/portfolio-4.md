@@ -11,7 +11,7 @@ collection: portfolio
 
 ## Project Overview
 
-![Yon2meet Introduction](/images/yon2meet/intro.png)
+![Yon2meet Introduction]({{ site.url }}{{ site.baseurl }}/images/yon2meet/intro.png)
 
 **Main Purpose:** Implemented automatic scheduling detection algorithm for Korean college students using Everytime schedule images.
 
@@ -22,17 +22,17 @@ collection: portfolio
 ### Step 1: Remove Needless Information
 **Remove non-face-to-face rows from Everytime timetable**
 
-![Step 1 Process](/images/yon2meet/1.png)
+![Step 1 Process]({{ site.url }}{{ site.baseurl }}/images/yon2meet/1.png)
 
 The first step involves preprocessing the Everytime schedule image by removing unnecessary information such as non-face-to-face (비대면) course indicators and other irrelevant elements.
 
 **Result of Step 1:**
-![Step 1 Result](/images/yon2meet/2.png)
+![Step 1 Result]({{ site.url }}{{ site.baseurl }}/images/yon2meet/2.png)
 
 ### Step 2: Gridline Detection
 **Using Canny Edge Detection and Hough Transform**
 
-![Gridline Detection](/images/yon2meet/3.png)
+![Gridline Detection]({{ site.url }}{{ site.baseurl }}/images/yon2meet/3.png)
 
 This step implements computer vision techniques to detect the gridlines in the timetable:
 - **Canny Edge Detection:** Identifies edges in the image
@@ -41,15 +41,15 @@ This step implements computer vision techniques to detect the gridlines in the t
 ### Step 3: Cell Size Detection
 **Filtering the distance of grid lines to detect cell size**
 
-![Cell Size Detection](/images/yon2meet/4.png)
+![Cell Size Detection]({{ site.url }}{{ site.baseurl }}/images/yon2meet/4.png)
 
 By analyzing the spacing between detected gridlines, the algorithm determines the standard cell size used in the timetable layout.
 
 ### Step 4: Start Time Detection
 **Using Quantized EfficientNet to detect start time**
 
-![Start Time Detection 1](/images/yon2meet/5.png)
-![Start Time Detection 2](/images/yon2meet/10.png)
+![Start Time Detection 1]({{ site.url }}{{ site.baseurl }}/images/yon2meet/5.png)
+![Start Time Detection 2]({{ site.url }}{{ site.baseurl }}/images/yon2meet/10.png)
 
 This step employs a deep learning approach:
 - **Model:** Quantized EfficientNet
@@ -59,15 +59,15 @@ This step employs a deep learning approach:
 ### Step 5: Cell Size Calculation
 **Calculate the cell size using information from steps 1-4**
 
-![Cell Size Calculation](/images/yon2meet/6.png)
+![Cell Size Calculation]({{ site.url }}{{ site.baseurl }}/images/yon2meet/6.png)
 
 Combines all previous information to accurately calculate the dimensions and positioning of each time slot in the schedule.
 
 ### Step 6: Schedule Extraction
 **Extract day and time information from personalized images**
 
-![Schedule Extraction 1](/images/yon2meet/7.png)
-![Schedule Extraction 2](/images/yon2meet/8.png)
+![Schedule Extraction 1]({{ site.url }}{{ site.baseurl }}/images/yon2meet/7.png)
+![Schedule Extraction 2]({{ site.url }}{{ site.baseurl }}/images/yon2meet/8.png)
 
 The final step extracts specific schedule information:
 - **Day identification:** Determines which days of the week

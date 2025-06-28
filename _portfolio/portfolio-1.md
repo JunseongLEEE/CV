@@ -16,7 +16,7 @@ This project aims to predict human emotions from a dog's perspective using deep 
 
 ## Project Results
 
-![YAI Toyproject Results](/images/Yai_toy/Yai_toy_image.png)
+![YAI Toyproject Results]({{ site.url }}{{ site.baseurl }}/images/Yai_toy/Yai_toy_image.png)
 
 Our model successfully predicts various emotional states with high confidence:
 - **Happy** (0.4825 confidence) - Top left image
@@ -35,7 +35,7 @@ We use **EfficientNetV2**, which improves training speed, model size, and memory
 - Progressive Learning
 
 <!-- Add model architecture diagram if available -->
-<!-- ![Model Architecture](/images/yai-model-architecture.png) -->
+<!-- ![Model Architecture]({{ site.url }}{{ site.baseurl }}/images/yai-model-architecture.png) -->
 
 ### Dataset
 - **Source:** Dog image dataset from Kaggle
@@ -45,7 +45,7 @@ We use **EfficientNetV2**, which improves training speed, model size, and memory
 - **Testing:** Real human image testing (conducted on me)
 
 <!-- Add dataset sample images if available -->
-<!-- ![Dataset Samples](/images/yai-dataset-samples.png) -->
+<!-- ![Dataset Samples]({{ site.url }}{{ site.baseurl }}/images/yai-dataset-samples.png) -->
 
 ### Model Training
 - **Platform:** Google Colab with TPU v2
@@ -56,7 +56,7 @@ We use **EfficientNetV2**, which improves training speed, model size, and memory
   - Validation accuracy: 72.91%
 
 <!-- Add training curves if available -->
-<!-- ![Training Results](/images/yai-training-curves.png) -->
+<!-- ![Training Results]({{ site.url }}{{ site.baseurl }}/images/yai-training-curves.png) -->
 
 ## Project Demo
 The images above demonstrate the practical application of our emotion recognition model. Each prediction includes:

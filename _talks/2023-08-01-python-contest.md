@@ -19,5 +19,5 @@ Excellent Prize winner at the Python Data Analysis Contest, Yonsei University, A
 
 ## Award Certificate:
 <!-- Upload your certificate image to /images/ folder and replace the filename below -->
-![Python Contest Certificate](/images/python-contest-certificate.jpg)
+![Python Contest Certificate]({{ site.url }}{{ site.baseurl }}/images/python-contest-certificate.jpg)
 

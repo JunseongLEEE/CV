@@ -14,7 +14,7 @@ collection: portfolio
 
 ## System Architecture
 
-![CURAITOR Architecture](/images/CURAITOR/Curaitor Arch.png)
+![CURAITOR Architecture]({{ site.url }}{{ site.baseurl }}/images/CURAITOR/Curaitor Arch.png)
 
 The CURAITOR system consists of two main components:
 1. **Image Color Correction Module** - Enhances artwork visual presentation
@@ -24,7 +24,7 @@ The CURAITOR system consists of two main components:
 
 ### 1. Image Color Correction (`fix_image.py`)
 
-![Image Adjustment Process](/images/CURAITOR/curaitor_img_adj.png)
+![Image Adjustment Process]({{ site.url }}{{ site.baseurl }}/images/CURAITOR/curaitor_img_adj.png)
 
 #### Functionality
 - **GPT-4 Integration:** Utilizes OpenAI's GPT-4 to analyze and adjust RGB values of input images
@@ -47,9 +47,9 @@ The CURAITOR system consists of two main components:
 
 ### 2. Music Generation (`music_generation.py`)
 
-![Music Generation Process](/images/CURAITOR/curaitor_music.png)
+![Music Generation Process]({{ site.url }}{{ site.baseurl }}/images/CURAITOR/curaitor_music.png)
 
-![Music Generation Architecture](/images/CURAITOR/curaitor_music_arc.png)
+![Music Generation Architecture]({{ site.url }}{{ site.baseurl }}/images/CURAITOR/curaitor_music_arc.png)
 
 #### Functionality
 - **Mood Analysis:** Analyzes exhibition images to determine overall emotional tone

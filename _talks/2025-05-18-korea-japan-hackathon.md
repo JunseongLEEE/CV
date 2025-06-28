@@ -24,6 +24,6 @@ Your dedication, hard work, and commitment have set a remarkable example for oth
 
 ## Certificate Image:
 <!-- Upload your certificate image to /images/ folder and replace the filename below -->
-![Korea Japan Hackathon Certificate](/images/korea-japan-hackathon-certificate.jpg)
+![Korea Japan Hackathon Certificate]({{ site.url }}{{ site.baseurl }}/images/korea-japan-hackathon-certificate.jpg)
 
 *To add your certificate image: Upload the image file to the `/images/` folder and update the filename above.* 

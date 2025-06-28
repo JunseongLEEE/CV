@@ -65,7 +65,7 @@ We evaluated five state-of-the-art language models:
 
 ### Story Generation Results
 
-![Story Generation Results](/images/Self/result-story.png)
+![Story Generation Results]({{ site.url }}{{ site.baseurl }}/images/Self/result-story.png)
 
 #### Key Findings for Story Generation:
 - **Inconsistent patterns:** Results vary significantly across models and evaluation methods
@@ -82,7 +82,7 @@ We evaluated five state-of-the-art language models:
 
 ### Summarization Results
 
-![Summarization Results](/images/Self/result-summary.png)
+![Summarization Results]({{ site.url }}{{ site.baseurl }}/images/Self/result-summary.png)
 
 #### Key Findings for Summarization:
 - **Consistent patterns:** More stable results across models compared to story generation

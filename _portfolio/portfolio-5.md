@@ -1,6 +1,6 @@
 ---
 title: "CURAITOR: AI Curator using OpenAI's API"
-excerpt: "An AI curator for image color correction and music generation using GPT-4<br/><img src='/images/CURAITOR/curaitor_img_adj.png'>"
+excerpt: "An AI curator for image color correction and music generation using GPT-4<br/><img src='{{ site.url }}{{ site.baseurl }}/images/CURAITOR/curaitor_img_adj.png'>"
 collection: portfolio
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Reverse dog emotion translation"
-excerpt: "YAI Toyproject : Translate Human emotion From a dog's perspective<br/><img src='/images/YAI_toy.png'>"
+excerpt: "YAI Toyproject : Translate Human emotion From a dog's perspective<br/><img src='{{ site.url }}{{ site.baseurl }}/images/YAI_toy.png'>"
 collection: portfolio
 ---
 

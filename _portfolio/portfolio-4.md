@@ -1,7 +1,9 @@
 ---
 title: "Yon2meet: Scheduling Application for Korean College Students"
-excerpt: "Automatic scheduling detection algorithm for Everytime schedule images<br/><img src='{{ site.url }}{{ site.baseurl }}/images/yon2meet/intro.png'>"
+excerpt: "Automatic scheduling detection algorithm for Everytime schedule images"
 collection: portfolio
+header:
+  teaser: yon2meet/intro.png
 ---
 
 # Yon2meet: Scheduling Application for Korean College Students

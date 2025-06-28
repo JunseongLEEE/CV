@@ -1,7 +1,9 @@
 ---
 title: "Can LLMs Distinguish Themselves? 🤖"
-excerpt: "An empirical study on self-recognition and self-preference bias in large language models<br/><img src='{{ site.url }}{{ site.baseurl }}/images/Self/self-preference.png'>"
+excerpt: "An empirical study on self-recognition and self-preference bias in large language models"
 collection: portfolio
+header:
+  teaser: Self/self-preference.png
 ---
 
 

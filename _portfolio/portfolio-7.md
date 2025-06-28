@@ -1,7 +1,9 @@
 ---
 title: "Building Air Traffic Control (ATC) sLM Agent"
-excerpt: "Developing AI-powered air traffic control agent using small language models to prevent aircraft collisions<br/><img src='{{ site.url }}{{ site.baseurl }}/images/ATC/atc_main_logo.png'>"
+excerpt: "Developing AI-powered air traffic control agent using small language models to prevent aircraft collisions"
 collection: portfolio
+header:
+  teaser: ATC/atc_main_logo.png
 ---
 
 # Building Air Traffic Control (ATC) sLM Agent

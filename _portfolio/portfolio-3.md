@@ -1,7 +1,9 @@
 ---
 title: "FINDER - 찾다. 찾아봐요, 다같이."
-excerpt: "Real-time information service for lost items on the subway and matching service with the finder<br/><img src='{{ site.url }}{{ site.baseurl }}/images/Finder/Finder_image1.png'>"
+excerpt: "Real-time information service for lost items on the subway and matching service with the finder"
 collection: portfolio
+header:
+  teaser: Finder/Finder_image1.png
 ---
 
 # FINDER - 찾다. 찾아봐요, 다같이.

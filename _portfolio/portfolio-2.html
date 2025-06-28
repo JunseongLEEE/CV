@@ -1,7 +1,115 @@
 ---
-title: "Portfolio item number 2"
-excerpt: "Short description of portfolio item number 2 <br/><img src='/images/500x300.png'>"
+title: "YAICON: MLM-finetuning-MBTI"
+excerpt: "A Multi-Stage Transfer Learning Approach for Personality Classification Using Masked Language Modeling<br/><img src='/images/yaicon-mlm-architecture.png'>"
 collection: portfolio
 ---
 
-This is an item in your portfolio. It can be have images or nice text. If you name the file .md, it will be parsed as markdown. If you name the file .html, it will be parsed as HTML. 
+<h1>YAICON: MLM-finetuning-MBTI</h1>
+
+<p><strong>Project Date:</strong> 2024.11.27<br>
+<strong>GitHub:</strong> <a href="#">Project Repository</a></p>
+
+<h2>Project Overview</h2>
+<p><strong>Title:</strong> "A Multi-Stage Transfer Learning Approach for Personality Classification Using Masked Language Modeling and Task-Specific Fine-Tuning"</p>
+<p><strong>Objective:</strong> Develop a model to classify 16 MBTI personality types using a novel three-phase approach</p>
+
+<h2>Architecture Overview</h2>
+<img src="/images/yaicon-mlm-architecture.png" alt="YAICON MLM Fine Tuning Architecture">
+
+<h2>Three-Phase Approach</h2>
+
+<h3>Phase 1: MBTI Foundation Learning</h3>
+<ul>
+<li><strong>Data:</strong> MBTI Official Documents (1,440 samples = 90 articles × 16 MBTI types)</li>
+<li><strong>Model:</strong> KcELECTRA + Classification Head</li>
+<li><strong>Output:</strong> Probability values (0~1) for EI, SN, TF, JP dimensions</li>
+<li><strong>Purpose:</strong> Learn basic MBTI classification capabilities</li>
+</ul>
+
+<h3>Phase 2: Domain-Specific MLM (Key Innovation)</h3>
+<ul>
+<li><strong>Innovation:</strong> Use GPT-4o to identify MBTI-relevant tokens for masking</li>
+<li><strong>Data:</strong> 14,400 samples (900 sentences × 16 MBTI types)</li>
+<li><strong>Process:</strong>
+  <ul>
+    <li>Identify tokens most representative of MBTI characteristics</li>
+    <li>Replace these tokens with [MASK]</li>
+    <li>Add MBTI embedding for contextual information</li>
+  </ul>
+</li>
+<li><strong>Output:</strong> Probability distribution over vocabulary</li>
+</ul>
+
+<h3>Phase 3: Final Classification</h3>
+<ul>
+<li><strong>Data:</strong> 80,000 real user texts</li>
+<li><strong>Purpose:</strong> Validate MBTI classification performance on actual texts</li>
+</ul>
+
+<h2>Dataset Overview</h2>
+<img src="/images/MLM_dataset_2.png" alt="YAICON Dataset Overview">
+
+<p>The project utilizes three distinct datasets:</p>
+<ul>
+<li><strong>MBTI Official Document Dataset:</strong> 1,440 samples (90 × 16 MBTI types)</li>
+<li><strong>Masked Dataset:</strong> 14,400 samples (900 × 16 MBTI types)</li>
+<li><strong>Article Dataset:</strong> 80,000 samples for final validation</li>
+</ul>
+
+<h2>Key Technical Features</h2>
+
+<h3>1. Domain-Specific MLM</h3>
+<ul>
+<li>Selective masking of meaningful tokens instead of random 15% masking</li>
+<li>Focus on vocabulary related to MBTI characteristics</li>
+</ul>
+
+<h3>2. MBTI Embedding</h3>
+<ul>
+<li>Represent 16 MBTI types as 128-dimensional embeddings</li>
+<li>Provide personality type-specific context during MLM</li>
+</ul>
+
+<h3>3. Multi-Stage Transfer Learning</h3>
+<ul>
+<li>Progressive learning across stages</li>
+<li>Domain knowledge → Language modeling → Actual classification</li>
+</ul>
+
+<h2>Experimental Results</h2>
+
+<h3>Performance Comparison</h3>
+<ul>
+<li><strong>MLM Fine Tuning:</strong> Test Accuracy <span style="color: #28a745; font-weight: bold;">81.64%</span></li>
+<li><strong>Standard Fine Tuning:</strong> Test Accuracy 81.30%</li>
+<li><strong>Improvement:</strong> <span style="color: #28a745; font-weight: bold;">0.34%p gain</span></li>
+</ul>
+
+<h3>Detailed Performance (MLM Fine Tuning)</h3>
+<ul>
+<li><strong>EI:</strong> 80.86%</li>
+<li><strong>SN:</strong> 82.31%</li>
+<li><strong>TF:</strong> 81.88%</li>
+<li><strong>JP:</strong> 81.50%</li>
+</ul>
+
+<h2>Model Training</h2>
+<ul>
+<li><strong>Platform:</strong> KT Cloud GPU</li>
+<li><strong>Base Model:</strong> KcELECTRA (Korean ELECTRA)</li>
+<li><strong>Training Strategy:</strong> Multi-stage transfer learning</li>
+<li><strong>Optimization:</strong> Domain-specific masked language modeling</li>
+</ul>
+
+<h2>Research Significance</h2>
+<ul>
+<li><strong>Effectiveness of domain-specific MLM demonstrated</strong></li>
+<li><strong>Multi-stage transfer learning improves performance</strong></li>
+<li><strong>MBTI embedding leverages contextual information</strong></li>
+<li><strong>Consistent but modest improvement over baseline methods</strong></li>
+</ul>
+
+<p><strong>Key Finding:</strong> This research shows that intermediate MLM with domain knowledge is more beneficial for personality classification than simple fine-tuning alone.</p>
+
+<h2>Technical Innovation</h2>
+<p>This project demonstrates the intersection of natural language processing, personality psychology, and transfer learning, offering a novel approach to personality classification through domain-aware masked language modeling.</p>

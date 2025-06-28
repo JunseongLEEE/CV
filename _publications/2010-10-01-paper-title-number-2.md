@@ -1,14 +1,21 @@
 ---
-title: "Paper Title Number 2"
+title: "Prediction of Highway Traffic Flow Based on Artificial Intelligence Algorithms Using California Traffic Data"
 collection: publications
-category: manuscripts
+category: conferences
 permalink: /publication/2010-10-01-paper-title-number-2
-excerpt: 'This paper is about the number 2. The number 3 is left for future work.'
-date: 2010-10-01
-venue: 'Journal 1'
-slidesurl: 'http://academicpages.github.io/files/slides2.pdf'
+excerpt: 'Work with CALTRANS, Qualcomm institute, predicting California highway traffic'
+date: 2025-06-30
+venue: 'ArXiv'
 paperurl: 'http://academicpages.github.io/files/paper2.pdf'
-citation: 'Your Name, You. (2010). &quot;Paper Title Number 2.&quot; <i>Journal 1</i>. 1(2).'
+
 ---
 
-The contents above will be part of a list of publications, if the user clicks the link for the publication than the contents of section will be rendered as a full page, allowing you to provide more information about the paper for the reader. When publications are displayed as a single page, the contents of the above "citation" field will automatically be included below this section in a smaller font.
+
+The study "Prediction of Highway Traffic Flow Based on Artificial Intelligence Algorithms Using California Traffic Data"
+presents a machine learning-based traffic flow prediction model to address global traffic congestion issues. The research
+utilized 30-second interval traffic data from California Highway 78 over a five-month period from July to November 2022,
+analyzing a 7.24km westbound section connecting "Melrose Dr" and "El-Camino Real" in the San Diego area. The study
+employed Multiple Linear Regression (MLR) and Random Forest (RF) algorithms, analyzing data collection intervals ranging
+from 30 seconds to 15 minutes. Using R², MAE, and RMSE as performance metrics, the analysis revealed that both MLR
+and RF models performed optimally with 10-minute data collection intervals. These findings are expected to contribute to
+future traffic congestion solutions and efficient traffic management.

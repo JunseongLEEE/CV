@@ -3,10 +3,10 @@ title: "Prediction of Highway Traffic Flow Based on Artificial Intelligence Algo
 collection: publications
 category: conferences
 permalink: /publication/2010-10-01-paper-title-number-2
-excerpt: 'Work with CALTRANS, Qualcomm institute, predicting California highway traffic'
+excerpt: 'Work with CALTRANS, Qualcomm institute, UCSD, predicting California highway traffic'
 date: 2025-06-30
 venue: 'ArXiv'
-paperurl: 'https://junseongleee.github.io/CV/files/paper2.pdf'
+paperurl: 'https://arxiv.org/abs/2507.13112'
 
 ---
 

@@ -9,7 +9,7 @@ header:
 
 **Project Date:** 2025/July~August
 **Competition:** SW-Centered University Consortium - Generative AI Software Development Contest for Social Problem Solving  
-**🏆 Award:** **1st Place Winner** - **Minister of Science and ICT Award**  
+**🏆 Award:** **Grand Place Winner** - **President of the Institute for Information & communication Technology Planning & Evaluation of Korea**  
 **Team Achievement:** Revolutionary Social Impact Solution  
 **Target Users:** 2.2 Billion Visually Impaired People Worldwide
 

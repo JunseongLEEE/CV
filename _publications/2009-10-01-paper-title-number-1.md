@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2009-10-01-paper-title-number-1
 excerpt: 'Construct an OOMB benchmark'
 date: 2025-05-21
-venue: 'arxiv(submitted in 2025 EMNLP)'
+venue: 'EMNLP 2025'
 paperurl: 'https://arxiv.org/abs/2505.15695'
 
 ---

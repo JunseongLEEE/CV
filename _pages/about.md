@@ -50,7 +50,7 @@ Patent
 
 Activities & Leadership
 ======
-- **YAI (Yonsei Artificial Intelligence)** — Executive member, *2024.06 – Present*. Hosted the **OpenAI × YAI Open Session** (2025.11), the first such event at a Korean university, by inviting OpenAI staff through connections made at UCSD.
+- **YAI (Yonsei Artificial Intelligence)** — Executive member, *2024.06 – Present*. Hosted the **OpenAI × YAI Open Session** (2025.11).
 
   ![OpenAI × YAI Open Session]({{ site.url }}{{ site.baseurl }}/images/openai_yai_open_session.jpg)
 

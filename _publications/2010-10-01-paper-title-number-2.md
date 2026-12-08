@@ -1,11 +1,11 @@
 ---
 title: "Prediction of Highway Traffic Flow Based on Artificial Intelligence Algorithms Using California Traffic Data"
 collection: publications
-category: conferences
+category: manuscripts
 permalink: /publication/2010-10-01-paper-title-number-2
-excerpt: 'Work with CALTRANS, Qualcomm institute, UCSD, predicting California highway traffic'
+excerpt: '<b>Junseong Lee</b>, Jaegwan Cho, Yoonju Cho, Seoyoon Choi, Yejin Shin. Highway traffic-flow prediction with Caltrans data, from the UCSD Qualcomm Institute AI program (2nd place). Under review at IEEE.'
 date: 2025-06-30
-venue: 'ArXiv'
+venue: 'arXiv:2507.13112 (under review at IEEE)'
 paperurl: 'https://arxiv.org/abs/2507.13112'
 
 ---

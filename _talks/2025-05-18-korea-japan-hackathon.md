@@ -1,5 +1,5 @@
 ---
-title: "Certificate of Grand Award - 2025 Korea x Japan SW AI Hackathon: The Bridge"
+title: "Grand Prize (1st Overall) — 2025 Korea × Japan SW·AI Hackathon “The Bridge”"
 collection: talks
 type: "Award"
 permalink: /talks/2025-05-18-korea-japan-hackathon

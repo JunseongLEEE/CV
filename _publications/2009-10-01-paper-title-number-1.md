@@ -3,9 +3,10 @@ title: "Can Large Language Models be Effective Online Opinion Miners?"
 collection: publications
 category: conferences
 permalink: /publication/2009-10-01-paper-title-number-1
-excerpt: 'Construct an OOMB benchmark'
+excerpt: 'Ryang Heo, Yongsik Seo, <b>Junseong Lee</b>, Dongha Lee. We construct OOMB, a benchmark for evaluating LLMs as online opinion miners.'
 date: 2025-05-21
 venue: 'EMNLP 2025'
+citation: 'Ryang Heo, Yongsik Seo, Junseong Lee, Dongha Lee. "Can Large Language Models be Effective Online Opinion Miners?" EMNLP 2025.'
 paperurl: 'https://arxiv.org/abs/2505.15695'
 
 ---

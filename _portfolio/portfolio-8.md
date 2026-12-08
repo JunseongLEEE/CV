@@ -142,12 +142,10 @@ The following examples demonstrate our pipeline's effectiveness in converting te
 #### Example 2: "Khaki triangles and azure crescents"
 
 **Stage 1: Stable Diffusion XL + LoRA Generation**
-![Stable Diffusion Result]({{ site.url }}{{ site.baseurl }}/images/kaggle_drawing_llm/abstract_stable_diffusion.png)
 
 *Abstract geometric composition with enhanced prompt processing for shape clarity*
 
 **Stage 2: Final SVG Conversion Result**
-![Final SVG Result]({{ site.url }}{{ site.baseurl }}/images/kaggle_drawing_llm/abstract_final_svg.png)
 
 *Optimized polygon extraction with 8-color quantization for abstract patterns*
 

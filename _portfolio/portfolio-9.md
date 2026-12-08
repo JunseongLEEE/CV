@@ -7,11 +7,17 @@ header:
 ---
 
 
-**Project Date:** 2025/July~August
-**Competition:** SW-Centered University Consortium - Generative AI Software Development Contest for Social Problem Solving  
-**🏆 Award:** **Grand Place Winner** - **President of the Institute for Information & communication Technology Planning & Evaluation of Korea**  
-**Team Achievement:** Revolutionary Social Impact Solution  
-**Target Users:** 2.2 Billion Visually Impaired People Worldwide
+**Project Date:** 2025.08 – Present  
+**🏆 Awards & Recognition:**
+- **Grand Prize** (President of IITP Award) — SW-Centered University Generative AI Contest, best of **406 teams from 58 universities** (2025.08)
+- **1st Place** — SK AI Summit 2025 *AI's Got Talent* (2025.11), featured on Channel i Industry News
+- **Patent application** — Real-time Environment Recognition and Voice Guidance System for the Visually Impaired (No. 10-2026-0109136, 2026.06)
+- Selected as a **Yonsei IHEI Social Venture**
+
+**Team:** Team 박준용 (김덕용, 박준형, 이준성) · Data & Language Intelligence Lab + Yonsei Multimodal AI Lab  
+**Links:** [GitHub](https://github.com/jun-brro/a-eye-public) · [Demo Video](https://www.youtube.com/watch?v=Pp1l2i-8r1c) · [Channel i Industry News](https://www.youtube.com/shorts/C9MT6LZ0r7c)  
+**Target Users:** 2.2 Billion Visually Impaired People Worldwide  
+**Tech Stack:** Gemini 2.0 Flash, Qwen-VL, WebRTC, Naver Cloud Maps API
 
 ## Project Overview
 
@@ -70,6 +76,16 @@ We recognize that challenges faced by visually impaired individuals are **not pe
 - **Maps Integration:** Naver Cloud Platform Maps API
 - **Hardware:** RTX 3090 GPU (4MB lightweight version)
 
+## On-device VLM & Accessibility Research
+
+### 🧠 Custom VQA Benchmark & On-device Model
+- Built our own **VQA benchmark from Google Street View pedestrian-environment data**
+- **Supervised fine-tuning (SFT) of Qwen-VL** on the benchmark
+- **8-bit quantization** for lightweight on-device inference
+
+### 📊 Public-data Mobility Analysis
+- Using public data, we analyzed 15-minute walking reach in Gangseo-gu, Seoul: visually impaired pedestrians reach only **0.65 km**, versus **2.90 km** for sighted pedestrians — about **1/4** of the distance
+
 ## Technical Innovation
 
 A-EYE incorporates several advanced technical innovations to ensure optimal real-time performance:
@@ -107,6 +123,14 @@ Complete details about the project's technical implementation, architecture desi
 - User testing results and feedback
 - Social impact measurement results
 - Future development plans and scalability
+
+### 🖼️ Contest Poster
+![A-EYE Poster]({{ site.url }}{{ site.baseurl }}/images/A-EYE/poster.jpg)
+
+### 📺 Media Coverage
+Featured on Channel i Industry News after winning 1st place at SK AI Summit 2025 ([watch](https://www.youtube.com/shorts/C9MT6LZ0r7c)).
+
+![Channel i Industry News]({{ site.url }}{{ site.baseurl }}/images/A-EYE/industry_news_sk_ai_summit.jpg)
 
 ## Social Impact & Future Vision
 
